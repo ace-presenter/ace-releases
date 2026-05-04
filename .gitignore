@@ -1,0 +1,7 @@
+# This repo only stores release binaries (uploaded as Release assets, not git-tracked).
+# Block all source-code-shaped files from accidental commits — the source lives elsewhere.
+
+*
+!README.md
+!LICENSE
+!.gitignore
